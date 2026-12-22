@@ -1,0 +1,7 @@
+bin/
+obj/
+vendor/
+__pycache__/
+*.exe
+AGENTS.md
+CLAUDE.md
